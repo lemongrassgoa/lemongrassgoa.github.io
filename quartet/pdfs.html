@@ -221,7 +221,8 @@ function isInPdfsFolder(file) {
   const parts = String(file.path || "").split("/");
   return parts.length >= 3 &&
          parts[0] === "quartet" &&
-         parts[1].startsWith("pdfs_");
+         parts[1] === "pdfs" &&
+         // parts[1].startsWith("pdfs_");
 }
 
 async function loadIndex() {
