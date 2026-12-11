@@ -2,8 +2,8 @@
   "repository": "lemongrassgoa/lemongrassgoa.github.io",
   "branch": "main",
   "folder": "quartet",
-  "generatedAt": "2026-12-09T18:28:47.550487+00:00",
-  "total": 172,
+  "generatedAt": "2026-12-11T07:21:32.018848+00:00",
+  "total": 173,
   "files": [
     {
       "name": "Thank You For The Music (String Quartet).mp4",
@@ -409,7 +409,7 @@
       "name": "BACH BWV 553 Prelude in C.pdf",
       "path": "quartet/pdfs/classical/BACH BWV 553 Prelude in C.pdf",
       "extension": ".pdf",
-      "size": 99418,
+      "size": 99480,
       "url": "https://raw.githubusercontent.com/lemongrassgoa/lemongrassgoa.github.io/main/quartet/pdfs/classical/BACH%20BWV%20553%20Prelude%20in%20C.pdf",
       "page": "https://github.com/lemongrassgoa/lemongrassgoa.github.io/blob/main/quartet/pdfs/classical/BACH%20BWV%20553%20Prelude%20in%20C.pdf"
     },
@@ -910,6 +910,14 @@
       "page": "https://github.com/lemongrassgoa/lemongrassgoa.github.io/blob/main/quartet/pdfs/english/CHRISTINA%20PERRI%20A%20Thousand%20Years.pdf"
     },
     {
+      "name": "CHRISTMAS Sleigh Ride.mp4",
+      "path": "quartet/pdfs/english/CHRISTMAS Sleigh Ride.mp4",
+      "extension": ".mp4",
+      "size": 7792768,
+      "url": "https://raw.githubusercontent.com/lemongrassgoa/lemongrassgoa.github.io/main/quartet/pdfs/english/CHRISTMAS%20Sleigh%20Ride.mp4",
+      "page": "https://github.com/lemongrassgoa/lemongrassgoa.github.io/blob/main/quartet/pdfs/english/CHRISTMAS%20Sleigh%20Ride.mp4"
+    },
+    {
       "name": "COLDPLAY Speed Of Sound.mp4",
       "path": "quartet/pdfs/english/COLDPLAY Speed Of Sound.mp4",
       "extension": ".mp4",
@@ -1249,7 +1257,7 @@
       "name": "Godacho Panv.pdf",
       "path": "quartet/pdfs/konkani/Godacho Panv.pdf",
       "extension": ".pdf",
-      "size": 150873,
+      "size": 152403,
       "url": "https://raw.githubusercontent.com/lemongrassgoa/lemongrassgoa.github.io/main/quartet/pdfs/konkani/Godacho%20Panv.pdf",
       "page": "https://github.com/lemongrassgoa/lemongrassgoa.github.io/blob/main/quartet/pdfs/konkani/Godacho%20Panv.pdf"
     },
@@ -1265,7 +1273,7 @@
       "name": "Juliana.pdf",
       "path": "quartet/pdfs/konkani/Juliana.pdf",
       "extension": ".pdf",
-      "size": 128127,
+      "size": 128678,
       "url": "https://raw.githubusercontent.com/lemongrassgoa/lemongrassgoa.github.io/main/quartet/pdfs/konkani/Juliana.pdf",
       "page": "https://github.com/lemongrassgoa/lemongrassgoa.github.io/blob/main/quartet/pdfs/konkani/Juliana.pdf"
     },
@@ -1297,7 +1305,7 @@
       "name": "Maria Pitache.pdf",
       "path": "quartet/pdfs/konkani/Maria Pitache.pdf",
       "extension": ".pdf",
-      "size": 177822,
+      "size": 125253,
       "url": "https://raw.githubusercontent.com/lemongrassgoa/lemongrassgoa.github.io/main/quartet/pdfs/konkani/Maria%20Pitache.pdf",
       "page": "https://github.com/lemongrassgoa/lemongrassgoa.github.io/blob/main/quartet/pdfs/konkani/Maria%20Pitache.pdf"
     },
