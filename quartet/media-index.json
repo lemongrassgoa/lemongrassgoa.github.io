@@ -2,8 +2,8 @@
   "repository": "lemongrassgoa/lemongrassgoa.github.io",
   "branch": "main",
   "folder": "quartet",
-  "generatedAt": "2026-12-14T04:53:27.214786+00:00",
-  "total": 175,
+  "generatedAt": "2026-12-14T09:58:11.834170+00:00",
+  "total": 176,
   "files": [
     {
       "name": "IMSLP30803-PMLP08586-Tchaikovsky-Op71PRtan.pdf",
@@ -497,7 +497,7 @@
       "name": "DOWLAND Can She Excuse My Wrongs.pdf",
       "path": "quartet/pdfs/classical/DOWLAND Can She Excuse My Wrongs.pdf",
       "extension": ".pdf",
-      "size": 64562,
+      "size": 65598,
       "url": "https://raw.githubusercontent.com/lemongrassgoa/lemongrassgoa.github.io/main/quartet/pdfs/classical/DOWLAND%20Can%20She%20Excuse%20My%20Wrongs.pdf",
       "page": "https://github.com/lemongrassgoa/lemongrassgoa.github.io/blob/main/quartet/pdfs/classical/DOWLAND%20Can%20She%20Excuse%20My%20Wrongs.pdf"
     },
@@ -604,6 +604,14 @@
       "size": 138047,
       "url": "https://raw.githubusercontent.com/lemongrassgoa/lemongrassgoa.github.io/main/quartet/pdfs/classical/MENDELSSOHN%20String%20Quartet%20in%20Eb%20Op%20277%20-%201.%20Adagio%20ma%20non%20troppo.pdf",
       "page": "https://github.com/lemongrassgoa/lemongrassgoa.github.io/blob/main/quartet/pdfs/classical/MENDELSSOHN%20String%20Quartet%20in%20Eb%20Op%20277%20-%201.%20Adagio%20ma%20non%20troppo.pdf"
+    },
+    {
+      "name": "MOZART Don Giovanni Canzonetta - Deh vieni alla finestra.pdf",
+      "path": "quartet/pdfs/classical/MOZART Don Giovanni Canzonetta - Deh vieni alla finestra.pdf",
+      "extension": ".pdf",
+      "size": 58466,
+      "url": "https://raw.githubusercontent.com/lemongrassgoa/lemongrassgoa.github.io/main/quartet/pdfs/classical/MOZART%20Don%20Giovanni%20Canzonetta%20-%20Deh%20vieni%20alla%20finestra.pdf",
+      "page": "https://github.com/lemongrassgoa/lemongrassgoa.github.io/blob/main/quartet/pdfs/classical/MOZART%20Don%20Giovanni%20Canzonetta%20-%20Deh%20vieni%20alla%20finestra.pdf"
     },
     {
       "name": "MOZART K 331 Piano Sonata No 11 - 3. Rondo Alla Turca.pdf",
