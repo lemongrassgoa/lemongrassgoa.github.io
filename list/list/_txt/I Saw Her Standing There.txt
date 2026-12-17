@@ -1,33 +1,61 @@
 I Saw her Standing There
 The Beatles [rhythm: Simple 4, bpm: 170]
 
-Well, she was just 17
-You know what I mean
+| D7 - - - | - - - - | G7 - - - | D7 - - - |
+Well, she was just 17 / You know what I mean
+| D7 - - - | - - - - | A7 - - - | - - - - |
 And the way she looked was way beyond compare
+| D - - - | D7 - - - | G - - - | Bb - - - |
 So how could I dance with another (Ooh)
+| D7 - - - | A7 - - - | D7 - - - | - - - - |
 When I saw her standing there
 
+| D7 - - - | - - - - | G7 - - - | D7 - - - |
 Well she looked at me, and I, I could see
+| D7 - - - | - - - - | A7 - - - | - - - - |
 That before too long I'd fall in love with her
+| D - - - | D7 - - - | G - - - | Bb - - - |
 She wouldn't dance with another (Whooh)
+| D7 - - - | A7 - - - | D7 - - - | - - - - |
 When I saw her standing there
 
-Well, my heart went "boom"
-When I crossed that room
-And I held her hand in mine...
+    | G7
+    Well, my heart went "boom" / When I crossed that room
+    | G7                   A7       G7
+    And I held her hand in mine...
 
-Whoah, we danced through the night
-And we held each other tight
+| D7 - - - | - - - - | G7 - - - | D7 - - - |
+Whoah, we danced through the night / And we held each other tight
+| D7 - - - | - - - - | A7 - - - | - - - - |
 And before too long I fell in love with her
+| D - - - | D7 - - - | G - - - | Bb - - - |
 Now I'll never dance with another (Whooh)
+| D7 - - - | A7 - - - | D7 - - - | - - - - |
 Since I saw her standing there
 
-Well, my heart went "boom"
-When I crossed that room
-And I held her hand in mine...
 
-Whoah, we danced through the night
-And we held each other tight
+    | G7
+    Well, my heart went "boom" / When I crossed that room
+    | G7                   A7       G7
+    And I held her hand in mine...
+
+| D7 - - - | - - - - | G7 - - - | D7 - - - |
+Whoah, we danced through the night / And we held each other tight
+| D7 - - - | - - - - | A7 - - - | - - - - |
 And before too long I fell in love with her
+| D - - - | D7 - - - | G - - - | Bb - - - |
 Now I'll never dance with another (Whooh)
+| D7 - - - | A7 - - - | D7 - - - | - - - - |
 Since I saw her standing there
+Since I saw her standing there
+Since I saw her standing there [G7 - A7 D7]
+
+
+MEDLEY
+/ Mamma Mia - ABBA
+| Sweet Child Of Mine - Guns n Roses
+| I Saw Her Standing There - Beatles
+| Sweet Sweet Smile - Carpenters
+| Crazy Little Thing Called Love - Queen
+| Dance With Me Tonight - Olly Murs
+\ Dear Future Husband - Meghan Trainor

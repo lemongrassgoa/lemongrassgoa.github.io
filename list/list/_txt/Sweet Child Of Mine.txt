@@ -1,6 +1,7 @@
 Guns n Roses
 Sweet Child Of Mine [rhythm: Simple 2, bpm: 125]
 
+D   C   G   D
 She's got a smile that it seems to me
 Reminds me of childhood memories
 Where everything
@@ -11,6 +12,7 @@ She takes me away to that special place
 And if I stared too long
 I'd probably break down and cry
 
+A   C   D
 Sweet child o' mine
 Sweet love of mine
 
@@ -28,8 +30,13 @@ To quietly pass me by
 Sweet child o' mine
 Sweet love of mine
 
-[4x]
-Where do we go?
-Where do we go now?
-Where do we go?
-Sweet child o' mine
+
+
+MEDLEY
+/ Mamma Mia - ABBA
+| Sweet Child Of Mine - Guns n Roses
+| I Saw Her Standing There - Beatles
+| Sweet Sweet Smile - Carpenters
+| Crazy Little Thing Called Love - Queen
+| Dance With Me Tonight - Olly Murs
+\ Dear Future Husband - Meghan Trainor
