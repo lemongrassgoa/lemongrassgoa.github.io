@@ -2,7 +2,7 @@
   "repository": "lemongrassgoa/lemongrassgoa.github.io",
   "branch": "main",
   "folder": "quartet",
-  "generatedAt": "2026-12-17T17:30:35.638708+00:00",
+  "generatedAt": "2026-12-18T08:35:45.549795+00:00",
   "total": 178,
   "files": [
     {
@@ -385,7 +385,7 @@
       "name": "BACH BWV 147 Jesu Joy of Man's Desiring.pdf",
       "path": "quartet/pdfs/classical/BACH BWV 147 Jesu Joy of Man's Desiring.pdf",
       "extension": ".pdf",
-      "size": 127138,
+      "size": 118061,
       "url": "https://raw.githubusercontent.com/lemongrassgoa/lemongrassgoa.github.io/main/quartet/pdfs/classical/BACH%20BWV%20147%20Jesu%20Joy%20of%20Man%27s%20Desiring.pdf",
       "page": "https://github.com/lemongrassgoa/lemongrassgoa.github.io/blob/main/quartet/pdfs/classical/BACH%20BWV%20147%20Jesu%20Joy%20of%20Man%27s%20Desiring.pdf"
     },
@@ -609,7 +609,7 @@
       "name": "MOZART Don Giovanni Canzonetta - Deh vieni alla finestra.pdf",
       "path": "quartet/pdfs/classical/MOZART Don Giovanni Canzonetta - Deh vieni alla finestra.pdf",
       "extension": ".pdf",
-      "size": 76222,
+      "size": 76178,
       "url": "https://raw.githubusercontent.com/lemongrassgoa/lemongrassgoa.github.io/main/quartet/pdfs/classical/MOZART%20Don%20Giovanni%20Canzonetta%20-%20Deh%20vieni%20alla%20finestra.pdf",
       "page": "https://github.com/lemongrassgoa/lemongrassgoa.github.io/blob/main/quartet/pdfs/classical/MOZART%20Don%20Giovanni%20Canzonetta%20-%20Deh%20vieni%20alla%20finestra.pdf"
     },
