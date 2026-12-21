@@ -2,8 +2,8 @@
   "repository": "lemongrassgoa/lemongrassgoa.github.io",
   "branch": "main",
   "folder": "quartet",
-  "generatedAt": "2026-12-20T19:19:34.138445+00:00",
-  "total": 178,
+  "generatedAt": "2026-12-21T18:05:57.102285+00:00",
+  "total": 179,
   "files": [
     {
       "name": "IMSLP30803-PMLP08586-Tchaikovsky-Op71PRtan.pdf",
@@ -316,6 +316,14 @@
       "size": 28367306,
       "url": "https://raw.githubusercontent.com/lemongrassgoa/lemongrassgoa.github.io/main/quartet/konkani/Meera%20Meera/WhatsApp%20Video%202024-02-20%20at%2017.49.35.mp4",
       "page": "https://github.com/lemongrassgoa/lemongrassgoa.github.io/blob/main/quartet/konkani/Meera%20Meera/WhatsApp%20Video%202024-02-20%20at%2017.49.35.mp4"
+    },
+    {
+      "name": "Time To Say Goodbye - Parts.pdf",
+      "path": "quartet/pdfs/Time To Say Goodbye - Parts.pdf",
+      "extension": ".pdf",
+      "size": 106511,
+      "url": "https://raw.githubusercontent.com/lemongrassgoa/lemongrassgoa.github.io/main/quartet/pdfs/Time%20To%20Say%20Goodbye%20-%20Parts.pdf",
+      "page": "https://github.com/lemongrassgoa/lemongrassgoa.github.io/blob/main/quartet/pdfs/Time%20To%20Say%20Goodbye%20-%20Parts.pdf"
     },
     {
       "name": "ALLISON Quadro Pavane and Galliard.mp4",
