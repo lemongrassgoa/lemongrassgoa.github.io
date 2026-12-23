@@ -51,3 +51,10 @@ function bodyLoad(){
     document.getElementById('banner').style.opacity = '1';
     document.getElementById('banner').style.filter = 'blur(0px)';
 }
+
+function togglePictures(){
+    let x=document.getElementById("VC");
+    x.childNodes[1].src="../images/quartet/joann.png"
+    x.childNodes[1].alt="Joann Fernandes"
+    x.childNodes[4].innerHTML="<b>Joann Fernandes</b>"
+}
