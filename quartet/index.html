@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en" style="">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="author" content="Lemongrass String Quartet">
+    <meta name="description" content="Lemongrass String Quartet">
+    <meta name="keywords" content="lemongrass, string, quartet, band, music, musician, mandolin, mandolinist, cello, cellist, viola, violist, violin, violinist, instrumental, easy listening, wedding, restaurant, hotel, cool, classical, serenade, best, unique">
+    <meta property="og:title" content="Lemongrass String Quartet">
+    <meta property="og:description" content="Lemongrass String Quartet">
+    <meta property="og:image" content="favicon.png">
+    
+    <title>Lemongrass String Quartet</title>
+    <link rel="icon" type="image/x-icon" href="../favicon.png" />
+    <link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css" />
+    <link rel="stylesheet" href="style.css" />
+
+</head>
+
+<body style="background-color: #000000;" onload="bodyLoad();">
+<!-- 
+<a href="https://docs.google.com/forms/d/e/1FAIpQLSe3F4cYKwqj41kLHsW_SQRp-AeeLZGUlbCRDQlyvVgBN0EhCg/viewform" target="_blank" class="button w3-animate-right">
+    <i class="my-float">Request a song!</i>
+</a>
+ -->
+<!-- <a href="upi://pay?pa=anandrlobo@okaxis&pn=Lemongrass Trio&cu=INR&mam=100"> -->
+    <img src="../images/logo.png" id="logo" alt="" class="w3-animate-left" style="">
+<!-- </a> -->
+
+<!-- Navbar -->
+<div class="w3-top">
+    <div class="w3-bar w3-blue-grey w3-card">
+        <a class="w3-bar-item w3-button w3-padding-large w3-hide-medium w3-hide-large w3-left" href="javascript:void(0)" onclick="menuToggle()" title="Toggle Navigation Menu"><i class="fa fa-bars"></i></a>
+        <a href="#quartet"                                     class="w3-bar-item w3-button w3-padding-large w3-hide-small">STRING QUARTET</a>
+        <a href="#media"                                    class="w3-bar-item w3-button w3-padding-large w3-hide-small">MEDIA</a>
+        <a href="#contact"                                  class="w3-bar-item w3-button w3-padding-large w3-hide-small">CONTACT</a>
+        <!-- <a href="gallery/"                  target="_blank" class="w3-bar-item w3-button w3-padding-large w3-hide-small">GALLERY</a> -->
+        <!-- <a href="docs/Lemongrass_about.pdf" target="_blank" class="w3-bar-item w3-button w3-padding-large w3-hide-small">ABOUT</a> -->
+        <!-- <a href="list/"                     target="_blank" class="w3-bar-item w3-button w3-padding-large w3-hide-small w3-display-right" style="opacity: 0.75;">REPERTOIRE</a> -->
+        <!-- <a href="docs/tech_rider.pdf"       target="_blank" class="w3-bar-item w3-button w3-padding-large w3-hide-small w3-display-right" style="opacity: 0.5;">TECH RIDER</a> -->
+    </div>
+</div>
+
+<!-- Navbar on small screens (remove the onclick attribute if you want the navbar to always show on top of the content when clicking on the links) -->
+<div id="navDemo" class="w3-bar-block w3-blue-grey w3-hide w3-hide-large w3-hide-medium w3-top w3-center" style="margin-top:46px">
+    <a href="#quartet"                                         class="w3-bar-item w3-button w3-padding-large" onclick="menuToggle()">STRING QUARTET</a>
+    <a href="#media"                                    class="w3-bar-item w3-button w3-padding-large" onclick="menuToggle()">MEDIA</a>
+    <a href="#contact"                                  class="w3-bar-item w3-button w3-padding-large" onclick="menuToggle()">CONTACT</a>
+    <!-- <a href="gallery/"                  target="_blank" class="w3-bar-item w3-button w3-padding-large" onclick="menuToggle()">GALLERY</a> -->
+    <!-- <a href="docs/Lemongrass_about.pdf" target="_blank" class="w3-bar-item w3-button w3-padding-large" onclick="menuToggle()">ABOUT</a> -->
+    <!-- <a href="list/"                     target="_blank" class="w3-bar-item w3-button w3-padding-large" onclick="menuToggle()" style="opacity: 0.75;">REPERTOIRE</a> -->
+    <!-- <a href="docs/tech_rider.pdf"       target="_blank" class="w3-bar-item w3-button w3-padding-large" onclick="menuToggle()" style="opacity: 0.5;">TECH RIDER</a> -->
+</div>
+
+<!-- Page content -->
+<div class="w3-content" style="max-width:2000px;margin-top:46px;">
+
+<!-- Banner Image -->
+<div class="w3-black" id="home">
+    <div class="mySlides w3-display-container w3-center w3-animate-opacity" style="display: none;">
+        <center><img src="../images/banner_lemongrass2.webp" id="banner" /></center>
+    </div>
+</div>
+<!--  -->
+<div class="content">
+    <!-- The Band Section -->
+    <div class="w3-black" id="quartet">
+        <div class="w3-container w3-content w3-center w3-padding-32" style="max-width:800px">
+            <h1 class="w3-wide hovereffect banner_name">Lemongrass String Quartet</h1>
+            <p class="w3-opacity hovereffect"><i>We make music, better.</i></p>
+            <div class="w3-row w3-padding-32">
+                <div class="w3-quarter hovereffect w3-animate-opacity">
+                    <img src="../images/quartet/ravi.png" class="w3-round personal-photo" alt="Ravi Almeida" style="" /><br />
+                    <p class="name" style="margin-bottom: 5px;"><b>Ravi Almeida</b></p>
+                    <p style="margin: 0px;">Violin</p>
+                </div>
+                <div class="w3-quarter hovereffect w3-animate-opacity">
+                    <img src="../images/quartet/karen.png" class="w3-round personal-photo" alt="Karen Coelho" style="" /><br />
+                    <p class="name" style="margin-bottom: 5px;"><b>Karen Coelho</b></p>
+                    <p style="margin: 0px;">Violin</p>
+                </div>
+                <div class="w3-quarter hovereffect w3-animate-opacity">
+                    <img src="../images/quartet/anand.png" class="w3-round personal-photo" alt="Anand Lobo" style="" /><br />
+                    <p class="name" style="margin-bottom: 5px;"><b>Anand Lobo</b></p>
+                    <p style="margin: 0px;">Viola</p>
+                </div>
+                <div class="w3-quarter hovereffect w3-animate-opacity">
+                    <img src="../images/quartet/alisha.png" class="w3-round personal-photo" alt="Alisha Almeida" style="" /><br />
+                    <p class="name" style="margin-bottom: 5px;"><b>Alisha Almeida</b></p>
+                    <p style="margin: 0px;">Cello</p>
+                </div>
+            </div>
+            <p class="w3-justify band_about">
+                Lemongrass String Quartet was started in 2026 by Anand Lobo, as a complementary intitiative to his cover band Lemongrass Acoustic Trio.
+            </p>
+        </div>
+    </div>
+
+    <!-- The Media Section -->
+    <div class="w3-black" id="media">
+        <div class="w3-container w3-content w3-center w3-padding-32" style="width: 80%">
+            <h2 class="w3-wide w3-center hovereffect">MEDIA</h2>
+            <br />
+            <iframe style="width: 90%; height: 40vw;" src="https://www.youtube.com/embed/videoseries?list=PLvIP4TPnJFf4Z00sNDuejEgCI12ETd0qb" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>            <!-- <br /><br /><br /> -->
+            <!-- <iframe id="gallery" src="gallery/index1.html#nanogallery/_nanogallery/0/1"  frameborder="0" ></iframe> -->
+        </div>
+    </div>
+    <!-- The Events Section -- >
+    <div class="w3-black" id="events">
+        <div class="w3-container w3-content w3-padding-32" style="max-width:600px; ">
+            <h2 class="w3-wide w3-center w3-text-white">Event Calendar</h3>
+            <h4 id="today" class="w3-wide w3-center w3-text-grey"></h3>
+            <iframe id="upcoming_events" src="https://calendar.google.com/calendar/embed?wkst=2&bgcolor=%23ffffff&ctz=Asia%2FKolkata&mode=AGENDA&showTitle=1&showNav=0&showDate=0&showPrint=0&showTabs=0&showCalendars=0&showTz=0&title=%20&src=NjNwazVpMjFhM3BocjBicXJhM2RucXNqNmNAZ3JvdXAuY2FsZW5kYXIuZ29vZ2xlLmNvbQ&color=%230B8043" frameborder="0" scrolling="yes"></iframe>
+        </div>
+    </div>
+    <!--  -->
+    
+    <!-- The Contact Section -->
+    <div class="w3-black" id="contact">
+        <div class="w3-container w3-content w3-padding-32" style="max-width:800px">
+            <h2 class="w3-wide w3-center hovereffect">CONTACT</h2>
+            <p class="w3-opacity w3-center"><i>Fan? Drop us a note!</i></p>
+            <div class="w3-row w3-padding-32">
+                <!-- <div class="w3-col m6 w3-large w3-margin-bottom"> -->
+                <div class="w3-center w3-large w3-margin-bottom">
+                    <a href="https://www.facebook.com/lemongrassgoa" target="_blank" class="social fb-link">
+                        <i class="fa fa-facebook-official"> </i>&nbsp;&nbsp;Facebook
+                    </a><br />
+                    <a href="https://www.instagram.com/lemongrassgoa" target="_blank" class="social insta-link">
+                        <i class="fa fa-instagram"> </i>&nbsp;&nbsp;Instagram
+                    </a><br />
+                    <a href="https://www.youtube.com/@lemongrassgoa" target="_blank" class="social yt-link">
+                        <i class="fa fa-youtube"> </i>&nbsp;&nbsp;YouTube
+                    </a><br /><br />
+                    <i class="fa fa-map-marker" style="width:30px"></i> Goa, India <br />
+                </div>
+            </div>
+            <!-- <div class="w3-display-container" style="height:100px;"> -->
+                <!-- <img src="../images/shutterstock/banner_nobg_small.png" id="watermark" alt="" class="w3-animate-opacity w3-display-middle"> -->
+            <!-- </div> -->
+        </div>
+    </div>
+    
+</div>    
+<!-- End Page Content -->
+</div>
+
+<!-- Footer -->
+<footer class="w3-container w3-center w3-xlarge w3-black">
+    <p class="w3-small">
+        Powered by <a href="https://www.w3schools.com/w3css/default.asp" target="_blank">w3.css</a> and <a href="https://www.github.io" target="_blank">Github Pages</a><br />
+        &copy; <script>document.write(new Date().getFullYear())</script> Anand Lobo. All rights reserved.
+    </p>
+</footer>
+<!-- Messenger Chat plugin Code -- >
+    <div id="fb-root"></div>
+
+    <!-- Your Chat plugin code - ->
+    <div id="fb-customer-chat" class="fb-customerchat">
+    </div>
+
+    <script>
+      var chatbox = document.getElementById('fb-customer-chat');
+      chatbox.setAttribute("page_id", "861119167236172");
+      chatbox.setAttribute("attribution", "biz_inbox");
+    </script>
+
+    <!-- Your SDK code -- >
+    <script>
+      window.fbAsyncInit = function() {
+        FB.init({
+          xfbml            : true,
+          version          : 'v13.0'
+        });
+      };
+
+      (function(d, s, id) {
+        var js, fjs = d.getElementsByTagName(s)[0];
+        if (d.getElementById(id)) return;
+        js = d.createElement(s); js.id = id;
+        js.src = 'https://connect.facebook.net/en_US/sdk/xfbml.customerchat.js';
+        fjs.parentNode.insertBefore(js, fjs);
+      }(document, 'script', 'facebook-jssdk'));
+    </script>
+    <!--  -->
+    <script src="script.js" type="text/javascript"></script>
+</body>
+</html>
