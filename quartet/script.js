@@ -43,8 +43,8 @@ document.getElementById('today').innerHTML = "Today: " + d.toDateString();
 function bodyLoad(){
     document.getElementById('banner').style.opacity = '1';
     document.getElementById('banner').style.filter = 'blur(0px)';
-    setTimeout(toggleVN2, 3500);
-    setTimeout(toggleVC, 7000);
+    setTimeout(toggleVN2, 4000);
+    setTimeout(toggleVC, 8000);
 }
 
 var _delay = 700;
@@ -66,7 +66,7 @@ function toggleVN2(){
         }
     }, 1050);
     setTimeout(function(){x.style.opacity = 1}, 1050);
-    setTimeout(toggleVN2, 7000);
+    setTimeout(toggleVN2, 8000);
 }
 var VC_pic = 0;
 function toggleVC(){
@@ -86,6 +86,6 @@ function toggleVC(){
         }
     }, 1050);
     setTimeout(function(){x.style.opacity = 1}, 1050);
-    setTimeout(toggleVC, 7000);
+    setTimeout(toggleVC, 8000);
 }
 
