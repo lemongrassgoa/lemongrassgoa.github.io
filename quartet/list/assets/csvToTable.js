@@ -90,12 +90,14 @@ var table_target;
                             table += '<th id="worknum" class="">';
                         else if(rowCell === 4)
                             table += '<th id="genre" class="">';
-                        if(rowCell < 5)
-                            table += rowCells[rowCell];
+                        table += rowCells[rowCell];
 	                    table += '</th>';
 	                } else {                                            // table BODY section
                         if(rowCell === 0){
-                            table += '<td class="composer">';
+                            table += '<td class="composer" style="font-weight: bold;">';
+                            let temp = rowCells[rowCell].replace(";", ",");
+                            console.log(temp);
+                            rowCells[rowCell] = temp;
                         }
                         else if (rowCell === 1){
                             table += '<td class="title">';

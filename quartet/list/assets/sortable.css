@@ -44,7 +44,7 @@
 .sortable {
   /* --stripe-color: #505050; */
   --stripe-color: #2e3939;
-  --th-color: #fff;
+  --th-color: #000;
   /* --th-bg: #808080; */
   --th-bg: #556666;
   --td-color: #fff;

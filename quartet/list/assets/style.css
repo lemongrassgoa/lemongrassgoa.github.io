@@ -1,8 +1,9 @@
 @import url("https://fonts.googleapis.com/css?family=Ubuntu");
 @import url("https://fonts.googleapis.com/css?family=Itim");
+@import url("https://fonts.googleapis.com/css?family=Commissioner");
 
 html, body {
-    font-family: "Ubuntu", "Tahoma", system-ui;
+    font-family: "Commissioner", "Ubuntu", "Tahoma", system-ui;
     background-color: #1f2424;
     line-height: 1.2em;
     /* color: gray; */
@@ -130,7 +131,7 @@ a {
     line-height: 0.9em;
 }
 .title {
-    font-style: italic;
+    /* font-style: italic; */
 }
 .title:hover{
 }
