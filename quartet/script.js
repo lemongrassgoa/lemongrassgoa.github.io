@@ -43,8 +43,8 @@ document.getElementById('today').innerHTML = "Today: " + d.toDateString();
 function bodyLoad(){
     document.getElementById('banner').style.opacity = '1';
     document.getElementById('banner').style.filter = 'blur(0px)';
-    setInterval(toggleVN2, 6000);
-    setInterval(toggleVC, 6300);
+    setTimeout(toggleVN2, 3500);
+    setTimeout(toggleVC, 7000);
 }
 
 var _delay = 700;
@@ -64,8 +64,9 @@ function toggleVN2(){
             x.childNodes[4].innerHTML="<b>Yulah Noronha</b>"
             VN2_pic = 0;
         }
-    }, 750);
-    setTimeout(function(){x.style.opacity = 1}, 750);
+    }, 1050);
+    setTimeout(function(){x.style.opacity = 1}, 1050);
+    setTimeout(toggleVN2, 7000);
 }
 var VC_pic = 0;
 function toggleVC(){
@@ -83,7 +84,8 @@ function toggleVC(){
             x.childNodes[4].innerHTML="<b>Joann Fernandes</b>"
             VC_pic = 0;
         }
-    }, 750);
-    setTimeout(function(){x.style.opacity = 1}, 750);
+    }, 1050);
+    setTimeout(function(){x.style.opacity = 1}, 1050);
+    setTimeout(toggleVC, 7000);
 }
 
