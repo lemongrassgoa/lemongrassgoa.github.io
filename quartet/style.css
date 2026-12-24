@@ -115,6 +115,11 @@ h1 {
     z-index: 9;
 }
 
+#logo1{
+    height: 250px;
+    margin: -40px 0px;
+}
+
 #watermark {
     pointer-events:none;
     width: 450px;
