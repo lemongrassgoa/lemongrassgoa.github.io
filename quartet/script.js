@@ -30,13 +30,6 @@ function menuToggle() {
     }
 }
 
-// When the user clicks anywhere outside of the modal, close it
-var modal = document.getElementById('ticketModal');
-    window.onclick = function(event) {
-    if (event.target == modal) {
-        modal.style.display = "none";
-    }
-}
 
 var d = new Date();
 var yy = d.getFullYear();
@@ -50,11 +43,47 @@ document.getElementById('today').innerHTML = "Today: " + d.toDateString();
 function bodyLoad(){
     document.getElementById('banner').style.opacity = '1';
     document.getElementById('banner').style.filter = 'blur(0px)';
+    setInterval(toggleVN2, 6000);
+    setInterval(toggleVC, 6300);
 }
 
-function togglePictures(){
-    let x=document.getElementById("VC");
-    x.childNodes[1].src="../images/quartet/joann.png"
-    x.childNodes[1].alt="Joann Fernandes"
-    x.childNodes[4].innerHTML="<b>Joann Fernandes</b>"
+var _delay = 700;
+var VN2_pic = 0;
+function toggleVN2(){
+    let x = document.getElementById("VN2");
+    x.style.opacity = 0;
+    setTimeout(function(){
+        if(VN2_pic == 0){
+            x.childNodes[1].src="../images/quartet/karen.png"
+            x.childNodes[1].alt="Karen Coelho"
+            x.childNodes[4].innerHTML="<b>Karen Coelho</b>"
+            VN2_pic = 1;
+        }else{
+            x.childNodes[1].src="../images/quartet/yulah.png"
+            x.childNodes[1].alt="Yulah Noronha"
+            x.childNodes[4].innerHTML="<b>Yulah Noronha</b>"
+            VN2_pic = 0;
+        }
+    }, 750);
+    setTimeout(function(){x.style.opacity = 1}, 750);
 }
+var VC_pic = 0;
+function toggleVC(){
+    let x = document.getElementById("VC");
+    x.style.opacity = 0;
+    setTimeout(function(){
+        if(VC_pic == 0){
+            x.childNodes[1].src="../images/quartet/alisha.png"
+            x.childNodes[1].alt="Alisha Almeida"
+            x.childNodes[4].innerHTML="<b>Alisha Almeida</b>"
+            VC_pic = 1;
+        }else{
+            x.childNodes[1].src="../images/quartet/joann.png"
+            x.childNodes[1].alt="Joann Fernandes"
+            x.childNodes[4].innerHTML="<b>Joann Fernandes</b>"
+            VC_pic = 0;
+        }
+    }, 750);
+    setTimeout(function(){x.style.opacity = 1}, 750);
+}
+
