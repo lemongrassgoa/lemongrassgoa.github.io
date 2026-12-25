@@ -119,6 +119,9 @@ h1 {
     height: 250px;
     margin: -40px 0px;
 }
+.w3-animate-top{
+    animation: animatetop 1s;
+}
 
 #watermark {
     pointer-events:none;
