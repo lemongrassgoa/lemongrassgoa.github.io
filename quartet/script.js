@@ -47,7 +47,6 @@ function bodyLoad(){
     setTimeout(toggleVC, 8000);
 }
 
-var _delay = 700;
 var VN2_pic = 0;
 function toggleVN2(){
     let x = document.getElementById("VN2");
@@ -65,7 +64,7 @@ function toggleVN2(){
             VN2_pic = 0;
         }
     }, 1050);
-    setTimeout(function(){x.style.opacity = 1}, 1050);
+    setTimeout(function(){x.style.opacity = 1}, 1100);
     setTimeout(toggleVN2, 8000);
 }
 var VC_pic = 0;
@@ -85,7 +84,7 @@ function toggleVC(){
             VC_pic = 0;
         }
     }, 1050);
-    setTimeout(function(){x.style.opacity = 1}, 1050);
+    setTimeout(function(){x.style.opacity = 1}, 1100);
     setTimeout(toggleVC, 8000);
 }
 
