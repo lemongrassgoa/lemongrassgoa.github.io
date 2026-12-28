@@ -128,7 +128,7 @@ a {
 #repertoire-list{
     opacity: 0;
     transition: opacity 300ms;
-    line-height: 0.9em;
+    line-height: 1em;
 }
 .title {
     /* font-style: italic; */
