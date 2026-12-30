@@ -2,8 +2,8 @@
   "repository": "lemongrassgoa/lemongrassgoa.github.io",
   "branch": "main",
   "folder": "quartet",
-  "generatedAt": "2026-12-30T01:55:29.898444+00:00",
-  "total": 183,
+  "generatedAt": "2026-12-30T04:59:10.332364+00:00",
+  "total": 187,
   "files": [
     {
       "name": "IMSLP30803-PMLP08586-Tchaikovsky-Op71PRtan.pdf",
@@ -692,6 +692,38 @@
       "size": 201084,
       "url": "https://raw.githubusercontent.com/lemongrassgoa/lemongrassgoa.github.io/main/quartet/pdfs/classical/PIAZZOLA%20Libertango.pdf",
       "page": "https://github.com/lemongrassgoa/lemongrassgoa.github.io/blob/main/quartet/pdfs/classical/PIAZZOLA%20Libertango.pdf"
+    },
+    {
+      "name": "ROWLEY Christmas Suite VA.pdf",
+      "path": "quartet/pdfs/classical/ROWLEY Christmas Suite VA.pdf",
+      "extension": ".pdf",
+      "size": 133928,
+      "url": "https://raw.githubusercontent.com/lemongrassgoa/lemongrassgoa.github.io/main/quartet/pdfs/classical/ROWLEY%20Christmas%20Suite%20VA.pdf",
+      "page": "https://github.com/lemongrassgoa/lemongrassgoa.github.io/blob/main/quartet/pdfs/classical/ROWLEY%20Christmas%20Suite%20VA.pdf"
+    },
+    {
+      "name": "ROWLEY Christmas Suite VC.pdf",
+      "path": "quartet/pdfs/classical/ROWLEY Christmas Suite VC.pdf",
+      "extension": ".pdf",
+      "size": 143134,
+      "url": "https://raw.githubusercontent.com/lemongrassgoa/lemongrassgoa.github.io/main/quartet/pdfs/classical/ROWLEY%20Christmas%20Suite%20VC.pdf",
+      "page": "https://github.com/lemongrassgoa/lemongrassgoa.github.io/blob/main/quartet/pdfs/classical/ROWLEY%20Christmas%20Suite%20VC.pdf"
+    },
+    {
+      "name": "ROWLEY Christmas Suite VN1.pdf",
+      "path": "quartet/pdfs/classical/ROWLEY Christmas Suite VN1.pdf",
+      "extension": ".pdf",
+      "size": 153644,
+      "url": "https://raw.githubusercontent.com/lemongrassgoa/lemongrassgoa.github.io/main/quartet/pdfs/classical/ROWLEY%20Christmas%20Suite%20VN1.pdf",
+      "page": "https://github.com/lemongrassgoa/lemongrassgoa.github.io/blob/main/quartet/pdfs/classical/ROWLEY%20Christmas%20Suite%20VN1.pdf"
+    },
+    {
+      "name": "ROWLEY Christmas Suite VN2.pdf",
+      "path": "quartet/pdfs/classical/ROWLEY Christmas Suite VN2.pdf",
+      "extension": ".pdf",
+      "size": 135596,
+      "url": "https://raw.githubusercontent.com/lemongrassgoa/lemongrassgoa.github.io/main/quartet/pdfs/classical/ROWLEY%20Christmas%20Suite%20VN2.pdf",
+      "page": "https://github.com/lemongrassgoa/lemongrassgoa.github.io/blob/main/quartet/pdfs/classical/ROWLEY%20Christmas%20Suite%20VN2.pdf"
     },
     {
       "name": "SCHUMANN Kinderszenen  No.7 Op.15 - 'Dreaming'.mp4",
